@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="nimapinfotech-suite">
+
+    <test name="nimapinfotech-tests">
+        <classes>
+            <class name="com.nipaminfotech.tests.LoginTest"/>
+            <class name="com.nipaminfotech.tests.PunchInTest"/>
+            <class name="com.nipaminfotech.tests.AddCustomerTest"/>
+        </classes>
+    </test>
+
+</suite>
